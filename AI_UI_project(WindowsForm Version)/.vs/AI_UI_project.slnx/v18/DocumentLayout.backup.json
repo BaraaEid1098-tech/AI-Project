@@ -1,0 +1,158 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\.Net projecs\\AI_UI_project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D3DC89-B213-4A80-9377-CA7A5ED1D783}|AI_UI_project\\AI_UI_project.csproj|e:\\.net projecs\\ai_ui_project\\ai_ui_project\\ai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D3DC89-B213-4A80-9377-CA7A5ED1D783}|AI_UI_project\\AI_UI_project.csproj|solutionrelative:ai_ui_project\\ai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D3DC89-B213-4A80-9377-CA7A5ED1D783}|AI_UI_project\\AI_UI_project.csproj|e:\\.net projecs\\ai_ui_project\\ai_ui_project\\dictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D3DC89-B213-4A80-9377-CA7A5ED1D783}|AI_UI_project\\AI_UI_project.csproj|solutionrelative:ai_ui_project\\dictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D3DC89-B213-4A80-9377-CA7A5ED1D783}|AI_UI_project\\AI_UI_project.csproj|e:\\.net projecs\\ai_ui_project\\ai_ui_project\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D3DC89-B213-4A80-9377-CA7A5ED1D783}|AI_UI_project\\AI_UI_project.csproj|solutionrelative:ai_ui_project\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D3DC89-B213-4A80-9377-CA7A5ED1D783}|AI_UI_project\\AI_UI_project.csproj|e:\\.net projecs\\ai_ui_project\\ai_ui_project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D3DC89-B213-4A80-9377-CA7A5ED1D783}|AI_UI_project\\AI_UI_project.csproj|solutionrelative:ai_ui_project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D3DC89-B213-4A80-9377-CA7A5ED1D783}|AI_UI_project\\AI_UI_project.csproj|e:\\.net projecs\\ai_ui_project\\ai_ui_project\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D3DC89-B213-4A80-9377-CA7A5ED1D783}|AI_UI_project\\AI_UI_project.csproj|solutionrelative:ai_ui_project\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D3DC89-B213-4A80-9377-CA7A5ED1D783}|AI_UI_project\\AI_UI_project.csproj|e:\\.net projecs\\ai_ui_project\\ai_ui_project\\simpleai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D3DC89-B213-4A80-9377-CA7A5ED1D783}|AI_UI_project\\AI_UI_project.csproj|solutionrelative:ai_ui_project\\simpleai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D3DC89-B213-4A80-9377-CA7A5ED1D783}|AI_UI_project\\AI_UI_project.csproj|e:\\.net projecs\\ai_ui_project\\ai_ui_project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D3DC89-B213-4A80-9377-CA7A5ED1D783}|AI_UI_project\\AI_UI_project.csproj|solutionrelative:ai_ui_project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dictionary.cs",
+              "DocumentMoniker": "E:\\.Net projecs\\AI_UI_project\\AI_UI_project\\Dictionary.cs",
+              "RelativeDocumentMoniker": "AI_UI_project\\Dictionary.cs",
+              "ToolTip": "E:\\.Net projecs\\AI_UI_project\\AI_UI_project\\Dictionary.cs*",
+              "RelativeToolTip": "AI_UI_project\\Dictionary.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T14:56:06.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Users.cs",
+              "DocumentMoniker": "E:\\.Net projecs\\AI_UI_project\\AI_UI_project\\Users.cs",
+              "RelativeDocumentMoniker": "AI_UI_project\\Users.cs",
+              "ToolTip": "E:\\.Net projecs\\AI_UI_project\\AI_UI_project\\Users.cs",
+              "RelativeToolTip": "AI_UI_project\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T14:55:48.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SimpleAI.cs",
+              "DocumentMoniker": "E:\\.Net projecs\\AI_UI_project\\AI_UI_project\\SimpleAI.cs",
+              "RelativeDocumentMoniker": "AI_UI_project\\SimpleAI.cs",
+              "ToolTip": "E:\\.Net projecs\\AI_UI_project\\AI_UI_project\\SimpleAI.cs*",
+              "RelativeToolTip": "AI_UI_project\\SimpleAI.cs*",
+              "ViewState": "AgIAADQAAAAAAAAAAAAuwAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T14:55:28.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ai.cs",
+              "DocumentMoniker": "E:\\.Net projecs\\AI_UI_project\\AI_UI_project\\Ai.cs",
+              "RelativeDocumentMoniker": "AI_UI_project\\Ai.cs",
+              "ToolTip": "E:\\.Net projecs\\AI_UI_project\\AI_UI_project\\Ai.cs*",
+              "RelativeToolTip": "AI_UI_project\\Ai.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T14:54:37.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameController.cs",
+              "DocumentMoniker": "E:\\.Net projecs\\AI_UI_project\\AI_UI_project\\GameController.cs",
+              "RelativeDocumentMoniker": "AI_UI_project\\GameController.cs",
+              "ToolTip": "E:\\.Net projecs\\AI_UI_project\\AI_UI_project\\GameController.cs",
+              "RelativeToolTip": "AI_UI_project\\GameController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAewJgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T14:54:09.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\.Net projecs\\AI_UI_project\\AI_UI_project\\Form1.cs",
+              "RelativeDocumentMoniker": "AI_UI_project\\Form1.cs",
+              "ToolTip": "E:\\.Net projecs\\AI_UI_project\\AI_UI_project\\Form1.cs",
+              "RelativeToolTip": "AI_UI_project\\Form1.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAswMgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T14:53:40.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\.Net projecs\\AI_UI_project\\AI_UI_project\\Program.cs",
+              "RelativeDocumentMoniker": "AI_UI_project\\Program.cs",
+              "ToolTip": "E:\\.Net projecs\\AI_UI_project\\AI_UI_project\\Program.cs",
+              "RelativeToolTip": "AI_UI_project\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T14:53:15.534Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

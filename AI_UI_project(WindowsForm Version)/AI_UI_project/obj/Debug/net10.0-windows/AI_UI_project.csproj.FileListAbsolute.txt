@@ -1,0 +1,16 @@
+E:\.Net projecs\AI_UI_project\AI_UI_project\bin\Debug\net10.0-windows\AI_UI_project.exe
+E:\.Net projecs\AI_UI_project\AI_UI_project\bin\Debug\net10.0-windows\AI_UI_project.deps.json
+E:\.Net projecs\AI_UI_project\AI_UI_project\bin\Debug\net10.0-windows\AI_UI_project.runtimeconfig.json
+E:\.Net projecs\AI_UI_project\AI_UI_project\bin\Debug\net10.0-windows\AI_UI_project.dll
+E:\.Net projecs\AI_UI_project\AI_UI_project\bin\Debug\net10.0-windows\AI_UI_project.pdb
+E:\.Net projecs\AI_UI_project\AI_UI_project\obj\Debug\net10.0-windows\Project.Form1.resources
+E:\.Net projecs\AI_UI_project\AI_UI_project\obj\Debug\net10.0-windows\AI_UI_project.csproj.GenerateResource.cache
+E:\.Net projecs\AI_UI_project\AI_UI_project\obj\Debug\net10.0-windows\AI_UI_project.GeneratedMSBuildEditorConfig.editorconfig
+E:\.Net projecs\AI_UI_project\AI_UI_project\obj\Debug\net10.0-windows\AI_UI_project.AssemblyInfoInputs.cache
+E:\.Net projecs\AI_UI_project\AI_UI_project\obj\Debug\net10.0-windows\AI_UI_project.AssemblyInfo.cs
+E:\.Net projecs\AI_UI_project\AI_UI_project\obj\Debug\net10.0-windows\AI_UI_project.csproj.CoreCompileInputs.cache
+E:\.Net projecs\AI_UI_project\AI_UI_project\obj\Debug\net10.0-windows\AI_UI_project.dll
+E:\.Net projecs\AI_UI_project\AI_UI_project\obj\Debug\net10.0-windows\refint\AI_UI_project.dll
+E:\.Net projecs\AI_UI_project\AI_UI_project\obj\Debug\net10.0-windows\AI_UI_project.pdb
+E:\.Net projecs\AI_UI_project\AI_UI_project\obj\Debug\net10.0-windows\AI_UI_project.genruntimeconfig.cache
+E:\.Net projecs\AI_UI_project\AI_UI_project\obj\Debug\net10.0-windows\ref\AI_UI_project.dll
